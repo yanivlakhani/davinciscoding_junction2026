@@ -3,7 +3,7 @@
 > **Junction 2026 · Meta AI Glasses Track · CRACI · ElevenLabs · Modal · Codex Side Tracks**
 >
 
-[![Watch the Video](https://img.shields.io/badge/Video-Presentation-red?style=for-the-badge&logo=youtube)](https://youtu.be/djcc0Ew6fec)
+🎥 **[Watch the Video Presentation](https://youtu.be/djcc0Ew6fec)**
 
 Every year, millions of elderly individuals suffer severe, life-threatening falls. The tech industry's answer so far has been a smartwatch or a plastic panic button on a lanyard around the neck. Both are failing.
 
